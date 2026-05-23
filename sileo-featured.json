@@ -1,0 +1,11 @@
+{
+    "class": "SileoFeaturedConfig",
+    "headline": "Basel AbuTaleb's Repo",
+    "subpanels": [
+        {
+            "class": "SileoFeaturedTweakListConfig",
+            "title": "All Packages",
+            "type": "all"
+        }
+    ]
+}

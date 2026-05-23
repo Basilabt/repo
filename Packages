@@ -1,0 +1,16 @@
+Package: com.basel.classdumper
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: Basel AbuTaleb
+Installed-Size: 212
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.basel.classdumper_0.0.1_iphoneos-arm64.deb
+Size: 17164
+MD5sum: 89107c8ca5545e920efe5e97d0da522b
+SHA1: 3b607bc7a18e97fdd4d8896d2a93dc6b7f456251
+SHA256: 4619a279ae7b0f0e0e8d8429b1e1003467a49e9e36f42ff62004a7c36bdc0f81
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: Basel AbuTaleb
+Name: BATClassDumper
+
